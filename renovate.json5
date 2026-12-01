@@ -13,14 +13,11 @@
   ],
   minimumReleaseAge: "7 days",
   nuget: {
+    ignorePresets: [":ignoreModulesAndTests"],
     packageRules: [
       {
         matchDepTypes: ["dotnet-sdk"],
         enabled: false,
-      },
-      {
-        matchFileNames: ["**/examples/**"],
-        enabled: true,
       },
     ],
   },
