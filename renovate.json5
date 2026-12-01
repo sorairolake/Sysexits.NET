@@ -11,9 +11,9 @@
     "schedule:weekly",
     ":configMigration",
   ],
+  ignorePresets: [":ignoreModulesAndTests"],
   minimumReleaseAge: "7 days",
   nuget: {
-    ignorePresets: [":ignoreModulesAndTests"],
     packageRules: [
       {
         matchDepTypes: ["dotnet-sdk"],
